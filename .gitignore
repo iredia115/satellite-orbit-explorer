@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.DS_Store
+# KML written when the notebook runs from notebooks/ (sample copy lives in outputs/)
+notebooks/*.kml
+# Workshop input files
+orbit_inputs/
